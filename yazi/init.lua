@@ -46,3 +46,14 @@ Header:children_add(function(self)
 		ui.Span(git_cache.branch):fg("magenta"),
 	}
 end, 500, Header.RIGHT)
+
+-- 4. Display hovered file's last modified date in the bottom status bar
+Status:children_add(function(self)
+	local h = self._current.hovered
+	if not h or not h.cha.mtime then
+		return ""
+	end
+
+	local time = os.date("%Y-%m-%d %H:%M", math.floor(h.cha.mtime))
+	return ui.Span(time .. " "):fg("cyan")
+end, 300, Status.RIGHT)

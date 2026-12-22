@@ -34,7 +34,8 @@ curl -fsSL https://raw.githubusercontent.com/olundberg/config_files/master/yazi/
      - `!` (Red): Merge conflicts
      - `↑N` / `↓N` (Cyan): Commits ahead/behind remote
      - `<branch>` (Magenta): Current branch name of the child repository
-4. **Custom Keymaps & Layout (`keymap.toml` & `yazi.toml`):**
+4. **Bottom Status Bar & Custom Keymaps/Layout (`init.lua`, `keymap.toml` & `yazi.toml`):**
+   - Displays the hovered file's last modified date (`YYYY-MM-DD HH:MM`) in the bottom status bar (alongside Yazi's built-in file size).
    - Miller column ratios set to `[ 2, 3, 6 ]`.
    - Directory bookmarks: `gr` (`~/repos`) and `go` (`~/orepos`).
 5. **Neovim Integration (`yazi.nvim`):**
