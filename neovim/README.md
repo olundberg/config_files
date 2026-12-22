@@ -47,7 +47,7 @@ Press **`Space`** and pause briefly to open the interactive Which-Key popup menu
 | `Space` `e` *(also `Space` `n` / `Space` `-`)* | Open Yazi file explorer at current file |
 | `Alt+f` (`<M-f>`) | Toggle last Yazi session |
 | `Space` `t` | Toggle CSV table view (colors + alignment) |
-| `Space` `w` | Save current file |
+| `Space` `w` | Switch between splits (`Ctrl+w w`) |
 | `Space` `h` | Clear search highlight |
 | `Space` `f` `f` | Find files (`fzf`) |
 | `Space` `f` `g` | Search text in project (`rg` / `git grep` / `grep`) |
