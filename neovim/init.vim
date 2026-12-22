@@ -169,7 +169,7 @@ vim.keymap.set("n", "<Leader>-", "<cmd>Yazi<CR>", { silent = true, desc = "Open 
 vim.keymap.set("n", "<Leader>n", "<cmd>Yazi<CR>", { silent = true, desc = "Open Yazi at current file" })
 vim.keymap.set("n", "<M-f>", "<cmd>Yazi toggle<CR>", { silent = true, desc = "Toggle last Yazi session" })
 vim.keymap.set("n", "<Leader>t", "<cmd>CsvViewToggle<CR>", { silent = true, desc = "Toggle CSV table view" })
-vim.keymap.set("n", "<Leader>w", "<cmd>update<CR>", { silent = true, desc = "Save current file" })
+vim.keymap.set("n", "<Leader>w", "<C-w>w", { silent = true, desc = "Switch between splits" })
 vim.keymap.set("n", "<Leader>h", "<cmd>nohlsearch<CR>", { silent = true, desc = "Clear search highlight" })
 
 -- Fuzzy Finder (fzf.vim) keymaps
