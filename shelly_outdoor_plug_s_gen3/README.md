@@ -28,3 +28,5 @@ Whenever you want a one-time delayed start (e.g., turn ON in 2 hours):
 1. Turn the plug **OFF**.
 2. In the device's **Timers** settings, enable **Auto ON** and set your desired countdown time.
 3. Once the countdown finishes and the plug turns **ON**, the script automatically turns **Auto ON** back off so it won't re-trigger later.
+
+> **Tip — Combine with Auto OFF**: Consider also enabling Shelly's built-in **Auto OFF** timer (e.g., turn OFF after 2–3 hours) so you don't have to remember to shut off the power manually. This works cleanly with the script without any changes: `Switch.SetConfig` only sets `auto_on: false` and leaves `auto_off` untouched, so the plug will turn ON after your delay, run for the Auto OFF duration, turn OFF automatically, and stay OFF.
