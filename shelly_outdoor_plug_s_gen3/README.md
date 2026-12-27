@@ -11,6 +11,14 @@ This script makes **Auto ON** behave as a true **one-shot countdown timer**:
 2. Reads the current switch configuration (`Switch.GetConfig`).
 3. If `auto_on` is enabled (`true`), it immediately disables it (`auto_on: false` via `Switch.SetConfig`) so the timer will not loop the next time you turn the plug OFF.
 
+## Connecting via the Shelly Cloud Web Interface
+
+You can also manage the plug and edit scripts from any desktop browser using Shelly's cloud web interface:
+
+1. Open **[https://control.shelly.cloud/](https://control.shelly.cloud/)**.
+2. Sign in with your **Shelly Cloud** account credentials (the same account used in the mobile app).
+3. Select your **Shelly Outdoor Plug S Gen3** device to control the switch, configure **Timers**, or manage **Scripts** (`</>`).
+
 ## How to Add the Script in the Shelly App
 
 1. Open the **Shelly Smart Control** app and select your **Shelly Outdoor Plug S Gen3** device.
